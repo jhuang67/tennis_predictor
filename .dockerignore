@@ -1,0 +1,10 @@
+.venv
+data
+artifacts
+tests
+docs
+.vibe-wise
+.agents
+**/__pycache__
+.pytest_cache
+.ruff_cache

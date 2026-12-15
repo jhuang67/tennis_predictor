@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+artifacts/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+artifacts_*/
+
+# Personal learning notes (kept local, not committed)
+docs/project-journal.md
+docs/interview-questions.md
+.vibe-wise/
+
+# Local Claude Code skills
+.agents/
+skills-lock.json
